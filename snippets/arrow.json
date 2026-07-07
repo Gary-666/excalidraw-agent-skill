@@ -1,0 +1,33 @@
+{
+  "id": "arrow-1",
+  "type": "arrow",
+  "x": 300,
+  "y": 145,
+  "width": 160,
+  "height": 0,
+  "angle": 0,
+  "strokeColor": "#1e1e1e",
+  "backgroundColor": "transparent",
+  "fillStyle": "solid",
+  "strokeWidth": 2,
+  "strokeStyle": "solid",
+  "roughness": 1,
+  "opacity": 100,
+  "groupIds": [],
+  "seed": 3001,
+  "version": 1,
+  "versionNonce": 4001,
+  "isDeleted": false,
+  "boundElements": null,
+  "link": null,
+  "locked": false,
+  "points": [
+    [0, 0],
+    [160, 0]
+  ],
+  "lastCommittedPoint": null,
+  "startBinding": null,
+  "endBinding": null,
+  "startArrowhead": null,
+  "endArrowhead": "arrow"
+}
