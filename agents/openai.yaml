@@ -1,4 +1,4 @@
 interface:
   display_name: "Excalidraw Skills"
-  short_description: "Create editable Excalidraw diagrams"
-  default_prompt: "Use $excalidraw-skills to create an editable software architecture diagram as a .excalidraw file."
+  short_description: "Create and preview editable Excalidraw diagrams"
+  default_prompt: "Use $excalidraw-skills to create and preview an editable software architecture diagram as a .excalidraw file."

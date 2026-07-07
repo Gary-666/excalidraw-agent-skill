@@ -12,6 +12,7 @@ This skill helps agents produce `.excalidraw` JSON files for architecture diagra
 - `snippets/`: reusable JSON fragments for common Excalidraw elements.
 - `examples/`: complete sample `.excalidraw` scenes.
 - `scripts/import_library_item.py`: helper for listing and importing items from `.excalidrawlib` files.
+- `scripts/preview_excalidraw.py`: local live-preview server for agent/browser verification.
 
 ## Usage
 
@@ -28,6 +29,22 @@ The skill will guide the agent to:
 3. Create valid `.excalidraw` JSON.
 4. Use snippets or library items when helpful.
 5. Validate the final scene with the quality checklist.
+
+## Live Preview
+
+Start a local preview for any `.excalidraw` file:
+
+```bash
+scripts/preview_excalidraw.py examples/flowchart.excalidraw
+```
+
+Then open the reported URL, usually:
+
+```text
+http://127.0.0.1:8123/
+```
+
+The page polls the file and refreshes the Excalidraw scene after edits. The server is self-contained Python, while the browser page loads React and `@excalidraw/excalidraw` from a CDN.
 
 ## Library Helper
 
@@ -50,5 +67,5 @@ The helper remaps element IDs, group IDs, bindings, and embedded files so import
 - Keep generated examples as valid `.excalidraw` JSON.
 - Prefer small, focused references over one large instruction file.
 - Add reusable element patterns to `snippets/` when they are generally useful.
+- Use `scripts/preview_excalidraw.py` for visual verification after layout-heavy changes.
 - Run the quality checklist in `references/quality-checklist.md` before shipping new examples or guidance.
-
